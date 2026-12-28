@@ -7,3 +7,5 @@
 /our-work/ /our-work 301
 /privacy-policy/ /privacy 301
 /privacy-policy /privacy 301
+# Two posts covered the same topic; the trim guide was merged into the prune guide.
+/blog/when-to-trim-trees-utah /blog/when-to-prune-trees-in-utah 301
