@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
 Disallow: /api/
-Disallow: /_astro/
 
 Sitemap: https://uphightreecare.com/sitemap-index.xml

@@ -205,5 +205,10 @@ if (widget && bodyEl) {
       : "Thanks — your info is in the review queue. If there’s a fit, we’ll reach out.");
   }
 
-  go(0);
+  // Links such as /contact#service=Tree%20Removal&city=Sandy start the form filled in.
+  const preset = new URLSearchParams(location.hash.slice(1));
+  data.city = (preset.get("city") || "").slice(0, 60);
+  if (SERVICES.includes(preset.get("service"))) data.service = preset.get("service");
+
+  go(data.service ? 1 : 0);
 }
